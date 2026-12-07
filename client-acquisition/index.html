@@ -9,11 +9,12 @@
 		<meta property="og:description" content="I build and run AI outbound systems that fill your client pipeline with hiring managers, without hiring a sales rep.">
 		<meta property="og:type" content="website">
 		<meta property="og:url" content="https://verditlabs.com/client-acquisition/">
+		<link rel="canonical" href="https://verditlabs.com/client-acquisition/">
 		<link rel="icon" href="/imgs/favicon.svg">
 
 		<!-- Generated Tailwind CSS (static, no build step needed) -->
 		<link rel="stylesheet" href="/tailwind.css">
-		<link rel="stylesheet" href="/site.css?v=accessibility-2">
+		<link rel="stylesheet" href="/site.css?v=public-pricing">
 
 		<!-- Custom Fonts - Self-hosted for better performance -->
 		<link rel="stylesheet" href="/fonts/inter-local.css">
@@ -35,18 +36,18 @@
 							<a href="/" class="logo">Verdit<span class="text-primary-600">Labs</span></a>
 							<span class="byline">by Vitor Pepicon</span>
 						</div>
-						<nav class="desktop-nav" aria-label="Main navigation">
+						<nav class="desktop-nav desktop-nav-wide" aria-label="Main navigation">
 							<a href="#services" class="nav-link">Services</a>
 							<a href="#testimonials" class="nav-link">Testimonials</a>
 							<a href="#pricing" class="nav-link">Pricing</a>
 							<a href="#faq" class="nav-link">FAQ</a>
 							<a href="#contact" class="nav-link">Contact</a>
-							<a href="/" class="nav-link">Staffing Ops</a>
+							<a href="/staffing-automation/" class="nav-link">Staffing Ops</a>
 						</nav>
 					</div>
 					<div class="flex items-center gap-4">
 						<!-- Mobile menu button -->
-						<div class="md:hidden">
+						<div class="mobile-nav-wide">
 							<button id="mobile-menu-toggle" class="p-2 relative z-10" type="button" aria-label="Open main navigation" aria-controls="mobile-menu" aria-expanded="false">
 								<svg id="icon-bars" class="icon-sm" aria-hidden="true"><use href="/imgs/icons.svg#icon-bars"></use></svg>
 								<svg id="icon-x" class="icon-sm hidden" aria-hidden="true"><use href="/imgs/icons.svg#icon-x"></use></svg>
@@ -59,7 +60,7 @@
 									<a href="#pricing" class="nav-link-mobile">Pricing</a>
 									<a href="#faq" class="nav-link-mobile">FAQ</a>
 									<a href="#contact" class="nav-link-mobile">Contact</a>
-									<a href="/" class="nav-link-mobile">Staffing Ops</a>
+									<a href="/staffing-automation/" class="nav-link-mobile">Staffing Ops</a>
 								</nav>
 							</div>
 						</div>
@@ -210,8 +211,8 @@
 					<div class="w-full max-w-2xl space-y-4 mx-auto text-center">
 						<h2 class="text-3xl sm:text-4xl font-display tracking-tight text-center">What clients say</h2>
 					</div>
-					<div class="sm:columns-2 lg:columns-3">
-						<div class="testimonial-col">
+					<div class="testimonial-grid">
+						<div class="testimonial-stack">
 							<figure class="testimonial-card">
 								<svg aria-hidden="true" width="105" height="78" class="testimonial-quote"><use href="/imgs/icons.svg#icon-quote"></use></svg>
 								<blockquote class="testimonial-text">Vitor is a beast. Honest, smart, hardworking. One of the best I've worked with.</blockquote>
@@ -224,8 +225,6 @@
 									<img src="/imgs/testimonials/eric.jpeg" alt="Eric Plotts" class="testimonial-photo" />
 								</figcaption>
 							</figure>
-						</div>
-						<div class="testimonial-col">
 							<figure class="testimonial-card">
 								<svg aria-hidden="true" width="105" height="78" class="testimonial-quote"><use href="/imgs/icons.svg#icon-quote"></use></svg>
 								<blockquote class="testimonial-text">Amazing experience with Vitor!! Will continue to work with him longterm.</blockquote>
@@ -239,7 +238,7 @@
 								</figcaption>
 							</figure>
 						</div>
-						<div class="testimonial-col">
+						<div class="testimonial-stack">
 							<figure class="testimonial-card">
 								<svg aria-hidden="true" width="105" height="78" class="testimonial-quote"><use href="/imgs/icons.svg#icon-quote"></use></svg>
 								<blockquote class="testimonial-text">Vitor is amazing! He did exactly what needed to be done and was fun to work with. He is very good at communication when we needed anything or had questions... The project was a huge success and we'll continue working together on this project for smaller portions of it.</blockquote>
@@ -253,7 +252,7 @@
 								</figcaption>
 							</figure>
 						</div>
-						<div class="testimonial-col">
+						<div class="testimonial-stack">
 							<figure class="testimonial-card">
 								<svg aria-hidden="true" width="105" height="78" class="testimonial-quote"><use href="/imgs/icons.svg#icon-quote"></use></svg>
 								<blockquote class="testimonial-text">I have never known a better and more professional in my life. A person who has enthusiasm, drive, is trustworthy, has perfect English... If you're looking for someone you won't have to worry about and he will solve everything for you, you definitely won't find a better consultant.</blockquote>
@@ -266,8 +265,6 @@
 									<img src="/imgs/testimonials/peter-renolds.webp" alt="Gary Nezri" class="testimonial-photo" />
 								</figcaption>
 							</figure>
-						</div>
-						<div class="testimonial-col">
 							<figure class="testimonial-card">
 								<svg aria-hidden="true" width="105" height="78" class="testimonial-quote"><use href="/imgs/icons.svg#icon-quote"></use></svg>
 								<blockquote class="testimonial-text">Super responsive, highly professional. We're already planning the next project.</blockquote>
@@ -487,18 +484,6 @@
 						<p class="text-lg tracking-tight">Questions? I reply within 24 hours.</p>
 						<p class="text-lg tracking-tight text-white-700">
 							<a href="mailto:vitor@verditlabs.com?Subject=Contact%20via%20VerditLabs&Body=I%20have%20a%20request.%20Looking%20forward%20to%20your%20response." class="text-white-700 hover:underline">vitor@verditlabs.com</a>
-						</p>
-						<div class="flex flex-col sm:flex-row items-center justify-center gap-3">
-							<p class="text-lg tracking-tight text-white-700">
-								<a href="https://x.com/vitorpepz" target="_blank" rel="noopener noreferrer" class="text-white-700 underline hover:text-white">Twitter</a>
-							</p>
-							<span class="hidden sm:inline text-white/50">|</span>
-							<p class="text-lg tracking-tight text-white-700">
-								<a href="https://www.linkedin.com/in/vitorpepicon" target="_blank" rel="noopener noreferrer" class="text-white-700 underline hover:text-white">LinkedIn</a>
-							</p>
-						</div>
-						<p class="pt-8">
-							<a href="/privacy-policy.html" class="inline-flex rounded-lg border border-white/30 px-4 py-2 text-base font-medium text-white transition-colors hover:bg-white hover:text-primary-700">Privacy Policy</a>
 						</p>
 					</div>
 				</div>
